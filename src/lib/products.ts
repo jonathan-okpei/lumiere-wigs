@@ -1,10 +1,17 @@
-import p1 from "@/assets/product-1.jpg";
-import p2 from "@/assets/product-2.jpg";
-import p3 from "@/assets/product-3.jpg";
-import p4 from "@/assets/product-4.jpg";
-import cLace from "@/assets/collection-lace.jpg";
-import cCurly from "@/assets/collection-curly.jpg";
-import cWave from "@/assets/collection-deepwave.jpg";
+import wig1 from "@/assets/wig1.jpg.asset.json";
+import wig2 from "@/assets/wig2.jpg.asset.json";
+import wig3 from "@/assets/wig3.jpg.asset.json";
+import wig4 from "@/assets/wig4.jpg.asset.json";
+import wig5 from "@/assets/wig5.jpg.asset.json";
+import wig6 from "@/assets/wig6.jpg.asset.json";
+import wig7 from "@/assets/wig7.jpg.asset.json";
+import wig9 from "@/assets/wig9.jpg.asset.json";
+import wig10 from "@/assets/wig10.jpg.asset.json";
+
+const W = {
+  w1: wig1.url, w2: wig2.url, w3: wig3.url, w4: wig4.url,
+  w5: wig5.url, w6: wig6.url, w7: wig7.url, w9: wig9.url, w10: wig10.url,
+};
 
 export type Product = {
   slug: string;
@@ -39,8 +46,8 @@ export const products: Product[] = [
       { name: "Honey Blonde", hex: "#c9a06b" },
       { name: "Chestnut", hex: "#5b3a25" },
     ],
-    image: p1,
-    gallery: [p1, cWave, cLace],
+    image: W.w7,
+    gallery: [W.w7, W.w2, W.w10],
     badge: "Editor's Pick",
     bestSeller: true,
     collection: "Straight Wigs",
@@ -59,8 +66,8 @@ export const products: Product[] = [
       { name: "Natural Black", hex: "#1a1411" },
       { name: "Caramel", hex: "#8a5a32" },
     ],
-    image: p2,
-    gallery: [p2, cWave, cLace],
+    image: W.w2,
+    gallery: [W.w2, W.w3, W.w4],
     badge: "HD Lace",
     bestSeller: true,
     newArrival: true,
@@ -80,8 +87,8 @@ export const products: Product[] = [
       { name: "Auburn", hex: "#7a3a25" },
       { name: "Natural Black", hex: "#1a1411" },
     ],
-    image: p3,
-    gallery: [p3, cLace],
+    image: W.w9,
+    gallery: [W.w9, W.w10],
     badge: "Glueless",
     collection: "Bob Wigs",
     newArrival: true,
@@ -100,8 +107,8 @@ export const products: Product[] = [
       { name: "Natural Black", hex: "#1a1411" },
       { name: "Espresso", hex: "#3d251a" },
     ],
-    image: p4,
-    gallery: [p4, cCurly],
+    image: W.w5,
+    gallery: [W.w5, W.w6],
     badge: "Signature",
     bestSeller: true,
     collection: "Curly Wigs",
@@ -111,12 +118,12 @@ export const products: Product[] = [
 ];
 
 export const collections = [
-  { slug: "lace-front", name: "Lace Front Wigs", image: cLace, count: 24 },
-  { slug: "glueless", name: "Glueless Wigs", image: cWave, count: 18 },
-  { slug: "hd-lace", name: "HD Lace Wigs", image: cLace, count: 16 },
-  { slug: "curly", name: "Curly Wigs", image: cCurly, count: 12 },
-  { slug: "straight", name: "Straight Wigs", image: cWave, count: 22 },
-  { slug: "bob", name: "Bob Wigs", image: cWave, count: 9 },
+  { slug: "lace-front", name: "Lace Front Wigs", image: W.w2, count: 24 },
+  { slug: "glueless", name: "Glueless Wigs", image: W.w7, count: 18 },
+  { slug: "hd-lace", name: "HD Lace Wigs", image: W.w4, count: 16 },
+  { slug: "curly", name: "Curly Wigs", image: W.w5, count: 12 },
+  { slug: "straight", name: "Straight Wigs", image: W.w1, count: 22 },
+  { slug: "bob", name: "Bob Wigs", image: W.w9, count: 9 },
 ];
 
 export const getProduct = (slug: string) => products.find((p) => p.slug === slug);
