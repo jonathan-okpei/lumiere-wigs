@@ -45,10 +45,9 @@ function HomePage() {
 function Hero() {
   return (
     <section className="relative min-h-screen w-full overflow-hidden">
-      <div className="absolute inset-0">
+      <div className="absolute inset-0 bg-black">
         <video
           src={heroVideo.url}
-          poster={heroImg}
           autoPlay
           muted
           loop
@@ -91,12 +90,6 @@ function Hero() {
           </div>
         </div>
 
-        <div className="pointer-events-none absolute bottom-8 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 text-[10px] uppercase tracking-[0.3em] text-white/70 sm:flex">
-          <span>Scroll</span>
-          <div className="relative h-10 w-px overflow-hidden bg-white/25">
-            <span className="animate-scroll-hint absolute inset-x-0 top-0 h-3 bg-[var(--gold)]" />
-          </div>
-        </div>
       </div>
     </section>
   );
