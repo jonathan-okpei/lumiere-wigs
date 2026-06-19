@@ -68,14 +68,14 @@ function Hero() {
             Hair that feels<br />
             <em className="font-normal italic text-[var(--gold)] drop-shadow-[0_2px_12px_rgba(0,0,0,0.45)]">unmistakably</em> yours.
           </h1>
-          <p className="mt-6 max-w-lg text-base leading-relaxed text-foreground/75 sm:text-lg">
+          <p className="mt-6 max-w-lg text-base leading-relaxed text-white/85 sm:text-lg">
             Hand-crafted human-hair wigs in HD lace and glueless silhouettes —
             engineered for comfort, finished like couture.
           </p>
           <div className="mt-9 flex flex-wrap gap-3">
             <Link
               to="/shop"
-              className="group inline-flex items-center gap-2 rounded-full bg-foreground px-7 py-4 text-sm font-medium text-background shadow-[var(--shadow-soft)] transition hover:bg-foreground/85"
+              className="group inline-flex items-center gap-2 rounded-full bg-white px-7 py-4 text-sm font-medium text-foreground shadow-[var(--shadow-soft)] transition hover:bg-white/90"
             >
               Shop Wigs
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
@@ -84,16 +84,16 @@ function Hero() {
               href={waLink("Hi! I'd like to book a consultation.")}
               target="_blank"
               rel="noreferrer"
-              className="glass inline-flex items-center gap-2 rounded-full px-7 py-4 text-sm font-medium text-foreground transition hover:bg-white/80"
+              className="inline-flex items-center gap-2 rounded-full border border-white/40 bg-white/10 px-7 py-4 text-sm font-medium text-white backdrop-blur-sm transition hover:bg-white/20"
             >
               Book a Consultation
             </a>
           </div>
         </div>
 
-        <div className="pointer-events-none absolute bottom-8 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 text-[10px] uppercase tracking-[0.3em] text-foreground/60 sm:flex">
+        <div className="pointer-events-none absolute bottom-8 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 text-[10px] uppercase tracking-[0.3em] text-white/70 sm:flex">
           <span>Scroll</span>
-          <div className="relative h-10 w-px overflow-hidden bg-foreground/15">
+          <div className="relative h-10 w-px overflow-hidden bg-white/25">
             <span className="animate-scroll-hint absolute inset-x-0 top-0 h-3 bg-[var(--gold)]" />
           </div>
         </div>
