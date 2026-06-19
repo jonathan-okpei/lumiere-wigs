@@ -46,24 +46,27 @@ function Hero() {
   return (
     <section className="relative min-h-screen w-full overflow-hidden">
       <div className="absolute inset-0">
-        <img
-          src={heroImg}
-          alt="Model wearing Lumière luxury wig"
+        <video
+          src={heroVideo.url}
+          poster={heroImg}
+          autoPlay
+          muted
+          loop
+          playsInline
           className="h-full w-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-[var(--ivory)]/30 via-[var(--blush)]/20 to-[var(--ivory)]/80" />
-        <div className="absolute inset-0 bg-gradient-to-r from-[var(--ivory)]/60 via-transparent to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/20 to-black/55" />
+        <div className="absolute inset-0 bg-gradient-to-r from-black/45 via-transparent to-transparent" />
       </div>
 
       <div className="relative mx-auto flex min-h-screen max-w-7xl flex-col justify-end px-6 pb-24 pt-40 sm:justify-center sm:pb-32">
         <div className="max-w-2xl animate-fade-up">
-          <span className="eyebrow inline-flex items-center gap-2">
-            <Sparkles className="h-3 w-3 text-[var(--gold)]" />
+          <span className="eyebrow inline-flex items-center gap-2 text-white/85">
             New Atelier Collection · F/W 26
           </span>
-          <h1 className="mt-5 font-serif text-5xl leading-[0.95] text-foreground sm:text-7xl lg:text-[5.5rem]">
+          <h1 className="mt-5 font-serif text-5xl leading-[0.95] text-white sm:text-7xl lg:text-[5.5rem]">
             Hair that feels<br />
-            <em className="font-normal italic text-[var(--taupe)]">unmistakably</em> yours.
+            <em className="font-normal italic text-[var(--gold)] drop-shadow-[0_2px_12px_rgba(0,0,0,0.45)]">unmistakably</em> yours.
           </h1>
           <p className="mt-6 max-w-lg text-base leading-relaxed text-foreground/75 sm:text-lg">
             Hand-crafted human-hair wigs in HD lace and glueless silhouettes —
