@@ -43,7 +43,7 @@ export const Route = createFileRoute("/product/$slug")({
 
 function ProductPage() {
   const { product } = Route.useLoaderData() as { product: Product };
-  const [active, setActive] = useState(0);
+  
   const [len, setLen] = useState(product.lengths[Math.floor(product.lengths.length / 2)]);
   const [color, setColor] = useState(product.colors[0]);
   const [cap, setCap] = useState("Medium");
