@@ -289,12 +289,14 @@ function Testimonials() {
 
 function InstagramGallery() {
   const imgs = [
-    "https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=600",
-    "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=600",
-    "https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?w=600",
-    "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=600",
-    "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=600",
-    "https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=600",
+    wig1.url,
+    feedMaking1,
+    wig3.url,
+    feedFlatlay,
+    wig5.url,
+    feedMaking2,
+    wig4.url,
+    wig6.url,
   ];
   return (
     <section className="bg-[var(--champagne)]/35 py-24 sm:py-32">
