@@ -1,7 +1,7 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { useState } from "react";
 import { ShieldCheck, Truck, RotateCcw, BadgeCheck, ShoppingBag, Plus, Minus, Star } from "lucide-react";
-import { getProduct, products } from "@/lib/products";
+import { getProduct, products, type Product } from "@/lib/products";
 import { ProductCard } from "@/components/site/ProductCard";
 import { waLink } from "@/lib/site";
 
@@ -42,7 +42,7 @@ export const Route = createFileRoute("/product/$slug")({
 });
 
 function ProductPage() {
-  const { product } = Route.useLoaderData();
+  const { product } = Route.useLoaderData() as { product: Product };
   const [active, setActive] = useState(0);
   const [len, setLen] = useState(product.lengths[Math.floor(product.lengths.length / 2)]);
   const [color, setColor] = useState(product.colors[0]);
