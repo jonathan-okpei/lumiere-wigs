@@ -1,18 +1,9 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import {
-  Sparkles,
-  ShieldCheck,
-  Truck,
-  CreditCard,
-  HandHeart,
-  ChevronDown,
-  Star,
-  ArrowRight,
-  Plus,
-  Minus,
-} from "lucide-react";
+import { ChevronDown, Star, ArrowRight, Plus, Minus } from "lucide-react";
 import { useState } from "react";
-import heroImg from "@/assets/hero.jpg";
+import heroVideo from "@/assets/hero.mp4.asset.json";
+import wig2 from "@/assets/wig2.jpg.asset.json";
+const heroImg = wig2.url;
 import craftImg from "@/assets/craft.jpg";
 import { products, collections } from "@/lib/products";
 import { ProductCard } from "@/components/site/ProductCard";
