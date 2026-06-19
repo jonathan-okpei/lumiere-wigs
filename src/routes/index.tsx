@@ -187,11 +187,11 @@ function BestSellers() {
 
 function WhyChooseUs() {
   const items = [
-    { icon: HandHeart, title: "100% Human Hair", text: "Ethically sourced, single-donor virgin hair." },
-    { icon: Sparkles, title: "Premium Craftsmanship", text: "Hand-tied lace by master atelier artisans." },
-    { icon: ShieldCheck, title: "Beginner-Friendly", text: "Glueless caps, pre-plucked, ready in minutes." },
-    { icon: Truck, title: "Worldwide Shipping", text: "Free express delivery on orders over $300." },
-    { icon: CreditCard, title: "Secure Payments", text: "256-bit encryption, all major cards & Klarna." },
+    { num: "01", title: "100% Human Hair", text: "Ethically sourced, single-donor virgin hair." },
+    { num: "02", title: "Premium Craftsmanship", text: "Hand-tied lace by master atelier artisans." },
+    { num: "03", title: "Beginner-Friendly", text: "Glueless caps, pre-plucked, ready in minutes." },
+    { num: "04", title: "Worldwide Shipping", text: "Free express delivery on orders over $300." },
+    { num: "05", title: "Secure Payments", text: "256-bit encryption, all major cards & Klarna." },
   ];
   return (
     <section className="mx-auto max-w-7xl px-6 py-24 sm:py-32">
@@ -200,12 +200,10 @@ function WhyChooseUs() {
         <h2 className="mt-3 font-serif text-4xl sm:text-5xl">A standard you can feel.</h2>
       </header>
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
-        {items.map(({ icon: Icon, title, text }) => (
+        {items.map(({ num, title, text }) => (
           <div key={title} className="group rounded-3xl border border-border/60 bg-card p-6 transition hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]">
-            <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[var(--champagne)] text-[var(--taupe)] transition group-hover:bg-[var(--gold)] group-hover:text-white">
-              <Icon className="h-5 w-5" />
-            </div>
-            <h3 className="mt-5 font-serif text-xl">{title}</h3>
+            <div className="font-serif text-2xl text-[var(--gold)]">{num}</div>
+            <h3 className="mt-4 font-serif text-xl">{title}</h3>
             <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{text}</p>
           </div>
         ))}
