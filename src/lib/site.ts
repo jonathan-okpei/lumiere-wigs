@@ -1,8 +1,8 @@
 export const SITE = {
   brand: "Lumière",
   tagline: "Luxury Hair, Reimagined",
-  whatsapp: "15551234567", // placeholder — replace with your number
-  whatsappDisplay: "+1 (555) 123-4567",
+  whatsapp: "2348012345678", // hypothetical Nigerian number
+  whatsappDisplay: "+234 801 234 5678",
   email: "hello@lumiere-hair.com",
   instagram: "https://instagram.com",
   facebook: "https://facebook.com",

@@ -10,7 +10,7 @@ export const Route = createFileRoute("/new-arrivals")({
     ],
   }),
   component: () => {
-    const list = products.filter((p) => p.newArrival).concat(products);
+    const list = Array.from(new Map(products.filter((p) => p.newArrival).concat(products).map((p) => [p.slug, p])).values());
     return (
       <section className="pb-24 pt-36 sm:pt-44">
         <div className="mx-auto max-w-7xl px-6">

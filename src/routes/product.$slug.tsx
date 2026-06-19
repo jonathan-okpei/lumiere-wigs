@@ -43,7 +43,7 @@ export const Route = createFileRoute("/product/$slug")({
 
 function ProductPage() {
   const { product } = Route.useLoaderData() as { product: Product };
-  const [active, setActive] = useState(0);
+  
   const [len, setLen] = useState(product.lengths[Math.floor(product.lengths.length / 2)]);
   const [color, setColor] = useState(product.colors[0]);
   const [cap, setCap] = useState("Medium");
@@ -58,18 +58,7 @@ function ProductPage() {
         <div className="mx-auto grid max-w-7xl gap-10 px-6 lg:grid-cols-2">
           <div>
             <div className="overflow-hidden rounded-3xl bg-[var(--champagne)]/50">
-              <img src={product.gallery[active]} alt={product.name} className="aspect-[4/5] w-full object-cover transition hover:scale-105" />
-            </div>
-            <div className="mt-3 grid grid-cols-4 gap-3">
-              {product.gallery.map((src, i) => (
-                <button
-                  key={i}
-                  onClick={() => setActive(i)}
-                  className={`overflow-hidden rounded-2xl transition ${active === i ? "ring-2 ring-[var(--gold)]" : "opacity-70 hover:opacity-100"}`}
-                >
-                  <img src={src} alt="" className="aspect-square w-full object-cover" />
-                </button>
-              ))}
+              <img src={product.image} alt={product.name} className="aspect-[4/5] w-full object-cover" />
             </div>
           </div>
 

@@ -2,7 +2,15 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ChevronDown, Star, ArrowRight, Plus, Minus } from "lucide-react";
 import { useState } from "react";
 import heroVideo from "@/assets/hero.mp4.asset.json";
+import wig1 from "@/assets/wig1.jpg.asset.json";
 import wig2 from "@/assets/wig2.jpg.asset.json";
+import wig3 from "@/assets/wig3.jpg.asset.json";
+import wig4 from "@/assets/wig4.jpg.asset.json";
+import wig5 from "@/assets/wig5.jpg.asset.json";
+import wig6 from "@/assets/wig6.jpg.asset.json";
+import feedMaking1 from "@/assets/feed-making1.jpg";
+import feedMaking2 from "@/assets/feed-making2.jpg";
+import feedFlatlay from "@/assets/feed-flatlay.jpg";
 const heroImg = wig2.url;
 import craftImg from "@/assets/craft.jpg";
 import { products, collections } from "@/lib/products";
@@ -45,10 +53,9 @@ function HomePage() {
 function Hero() {
   return (
     <section className="relative min-h-screen w-full overflow-hidden">
-      <div className="absolute inset-0">
+      <div className="absolute inset-0 bg-black">
         <video
           src={heroVideo.url}
-          poster={heroImg}
           autoPlay
           muted
           loop
@@ -91,12 +98,6 @@ function Hero() {
           </div>
         </div>
 
-        <div className="pointer-events-none absolute bottom-8 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 text-[10px] uppercase tracking-[0.3em] text-white/70 sm:flex">
-          <span>Scroll</span>
-          <div className="relative h-10 w-px overflow-hidden bg-white/25">
-            <span className="animate-scroll-hint absolute inset-x-0 top-0 h-3 bg-[var(--gold)]" />
-          </div>
-        </div>
       </div>
     </section>
   );
@@ -288,12 +289,14 @@ function Testimonials() {
 
 function InstagramGallery() {
   const imgs = [
-    "https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=600",
-    "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=600",
-    "https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?w=600",
-    "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=600",
-    "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=600",
-    "https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=600",
+    wig1.url,
+    feedMaking1,
+    wig3.url,
+    feedFlatlay,
+    wig5.url,
+    feedMaking2,
+    wig4.url,
+    wig6.url,
   ];
   return (
     <section className="bg-[var(--champagne)]/35 py-24 sm:py-32">
